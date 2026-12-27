@@ -2,6 +2,8 @@
 
 **Won Shik Paik · Independent Researcher, New Zealand · Design paper v1.0 · 27 December 2026**
 
+[Zenodo v1.0 · DOI 10.5281/zenodo.25679192](https://doi.org/10.5281/zenodo.25679192) · [All versions](https://doi.org/10.5281/zenodo.25679191)
+
 [Read the illustrated 21-page paper](Adaptive_Golf_Eyewear_v1.0.pdf)
 
 How far is left? How far did the ball travel? Where did it fly? Where should I look?
@@ -61,7 +63,7 @@ AR replay, voice output, club advice and physical eyewear remain proposed featur
 No hardware accuracy, field performance or patent priority has been established.
 The PDF discusses related work, optional modules and validation plans.
 
-For the original extracted archive, run `python verify.py` to check the files listed in
+For this repository or the original extracted archive, run `python verify.py` to check the files listed in
 SHA256SUMS. The manifest excludes itself and generated build files. Git settings that
 change line endings can change checksums.
 
@@ -76,7 +78,15 @@ change line endings can change checksums.
   title, annotation and URL. Source types include two journal studies, seven patent
   publications, product descriptions and institutional guidance.
 
+## Licensing
+
+- Paper (PDF) — [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+- Original Python source code — Copyright © 2026 Won Shik Paik. All rights reserved.
+- DejaVu fonts — see [fonts/LICENSE.txt](fonts/LICENSE.txt).
+
+## Citation
+
 **Suggested citation** — Paik, Won Shik (27 December 2026).
-*Adaptive Golf Eyewear: Four Questions on Every Hole*. Engineering design paper, version 1.0.
+*Adaptive Golf Eyewear: Four Questions on Every Hole*. Engineering design paper, version 1.0. Zenodo. https://doi.org/10.5281/zenodo.25679192
 
 See [release history](CHANGELOG.md) for the versioning policy.
