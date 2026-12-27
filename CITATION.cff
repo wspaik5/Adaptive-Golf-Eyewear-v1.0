@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying engineering design paper when referring to this example."
+title: "Adaptive Golf Eyewear: Four Questions on Every Hole"
+authors:
+  - family-names: "Paik"
+    given-names: "Won Shik"
+version: "1.0"
+date-released: 2026-12-27

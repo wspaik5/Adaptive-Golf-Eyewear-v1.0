@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "shot_id": "demo-01",
+  "input_carry_estimate_m": 168,
+  "searching": {
+    "initial_m": 320.0,
+    "predicted_xy_m": [
+      178,
+      20
+    ],
+    "search_radius_m": 5,
+    "confirmed_xy_m": null,
+    "walk_to_area_m": 25.0,
+    "total_m": null,
+    "remaining_m": null,
+    "spoken_remaining_m": null
+  },
+  "identified": {
+    "initial_m": 320.0,
+    "predicted_xy_m": [
+      178,
+      20
+    ],
+    "search_radius_m": 5,
+    "confirmed_xy_m": [
+      180,
+      20
+    ],
+    "walk_to_area_m": null,
+    "total_m": 181.1,
+    "remaining_m": 141.4,
+    "spoken_remaining_m": 140
+  }
+}

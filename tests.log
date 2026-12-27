@@ -1,0 +1,11 @@
+test_bad_input (test_shot.TestShot.test_bad_input) ... ok
+test_inside (test_shot.TestShot.test_inside) ... ok
+test_off_line (test_shot.TestShot.test_off_line) ... ok
+test_past_pin (test_shot.TestShot.test_past_pin) ... ok
+test_prediction_retained (test_shot.TestShot.test_prediction_retained) ... ok
+test_search (test_shot.TestShot.test_search) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

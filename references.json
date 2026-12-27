@@ -1,0 +1,157 @@
+[
+  [
+    "18Birdies. Connect 18Birdies to Meta Glasses.",
+    "Knowledge Base, voice commands for green distances. The front, centre and back of a green are distinct from a verified pin position.",
+    "https://help.18birdies.com/article/763-connect-18birdies-to-meta-glasses"
+  ],
+  [
+    "Arccos Golf. AI-powered golf experience for Meta AI Glasses.",
+    "Product announcement. Voice delivery of personalised club advice and adjustments for weather provides a comparison for practice mode.",
+    "https://uk.arccosgolf.com/en-jp/blogs/community/the-smart-play-arccos-brings-ai-insights-to-meta-ai-glasses"
+  ],
+  [
+    "BirdiLens. Frequently asked questions.",
+    "Support page, display power management. A change in head posture can blank the screen. Cancellation of a pending voice cue requires a separate test.",
+    "https://birdilens.com/pages/faq"
+  ],
+  [
+    "MILESEEY. Horizon Smart Golf Sunglasses.",
+    "Product specification. The advertised course database and subscription model inform the standalone option. Course coverage does not guarantee current flag coordinates.",
+    "https://mileseeygolf.com/products/horizon-smart-golf-sunglasses"
+  ],
+  [
+    "iGolf. Golf Smart Glasses & Audio Wearables.",
+    "Integration overview. Describes course and position processing on a phone with transfer to eyewear over Bluetooth.",
+    "https://igolf.com/industries/smart-glasses-audio-wearables/"
+  ],
+  [
+    "G. Mingo. Range finder and global positioning glasses.",
+    "US20150070649A1, published 12 March 2015. Combines wearable positioning and optical range measurement. Compare with the dated map reference in Section 4.1.",
+    "https://patents.google.com/patent/US20150070649A1/en"
+  ],
+  [
+    "W. A. Terre. Thermal-assisted golf rangefinder systems and methods.",
+    "US20160074724A1, published 17 March 2016. Thermal target acquisition and ranging illustrate the distinction between identifying a target and measuring its distance.",
+    "https://patents.google.com/patent/US20160074724A1/en"
+  ],
+  [
+    "M. Williams, A. Reed, P. Buonopane and S. Collins. Digital platform for artificial intelligence based golf shot strategy.",
+    "WO2025155466A1, published 24 July 2025. Club dispersion and course features are relevant to the optional practice ranking.",
+    "https://patents.google.com/patent/WO2025155466A1/en"
+  ],
+  [
+    "H. Johnson. Weather-based projectile range prediction and club selector tool.",
+    "US12528005B2, published 20 January 2026. Weather-dependent range and club choice overlap with the proposed practice feature.",
+    "https://patents.google.com/patent/US12528005B2/en"
+  ],
+  [
+    "The R&A. Rules of Golf, Rule 4. The Player’s Equipment.",
+    "See Rule 4.3a(1)–(3) on distance and direction, wind and information collected during a round. Read with the local rule in [29].",
+    "https://www.randa.org/rog/the-rules-of-golf/rule-4"
+  ],
+  [
+    "Intellectual Property Office of New Zealand. Protecting and registering your IP.",
+    "Official overview of protection routes and timing. Background for the choice to publish a technical description.",
+    "https://www.iponz.govt.nz/learn-ip/protecting-and-registering-your-intellectual-property-ip/"
+  ],
+  [
+    "Intellectual Property Office of New Zealand. Section 8. The meaning of prior art base.",
+    "Patent examination manual. Discusses public availability and timing. The technical comparison in this paper does not assess the validity of individual claims.",
+    "https://www.iponz.govt.nz/get-ip/patents/examination-manual/current/the-meaning-of-prior-art-base/"
+  ],
+  [
+    "Zenodo. Digital Object Identifier (DOI).",
+    "Deposit guidance on reserving and registering an identifier. The citation should use the published version’s DOI once assigned.",
+    "https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/"
+  ],
+  [
+    "SunSmart New Zealand. Wrap on sunglasses.",
+    "Public guidance on sunglasses and eye coverage. Used to define the optical test questions. No assembled prototype has undergone UV testing.",
+    "https://www.sunsmart.org.nz/be-sunsmart/wrap-on-sunglasses/"
+  ],
+  [
+    "Even Realities. Even G1 A Smart Glasses.",
+    "Configuration page for prescription choices and clip-on accessories. An example of separating everyday vision correction from sun protection.",
+    "https://www.evenrealities.com/en-NZ/products/g1-a"
+  ],
+  [
+    "ENGO. ENGO 3 Photochromic.",
+    "Sports display product page. Shows a combination of a wearable display and a variable-tint lens. Performance during a golf swing requires separate study.",
+    "https://engoeyewear.com/en-us/products/engo-3-photochromic"
+  ],
+  [
+    "Transitions Optical. Light Intelligent Photochromic Lenses.",
+    "Manufacturer overview of reversible darkening and clearing. Switching time in the proposed frame remains an experimental question.",
+    "https://www.transitions.com/en-au/"
+  ],
+  [
+    "XREAL. Air 2 series.",
+    "Product comparison including optical inserts and Air 2 Pro dimming. Provides a precedent for electrically controlled tint and a separate correction layer.",
+    "https://eu.shop.xreal.com/products/xreal-air-2"
+  ],
+  [
+    "J. Kim, B. Boudaoud, M. Stengel, J. B. Spjut and M. S. McGuire. Modular prescription augmented reality display.",
+    "US20230251508A1, published 10 August 2023. A related modular optical architecture for prescription displays.",
+    "https://patents.google.com/patent/US20230251508A1/en"
+  ],
+  [
+    "Shot Scope. How to Use the ‘Last Shot’ Feature on X5.",
+    "X5 Support, updated 2 September 2026. Documents shot distance in GPS and tracking modes. Endpoint distance alone cannot resolve the first bounce.",
+    "https://x5support.shotscope.com/hc/en-us/articles/13436860443665-How-to-Use-the-Last-Shot-Feature-on-X5"
+  ],
+  [
+    "Shot Tracer. Streaming.",
+    "Application documentation for live flight graphics in a video stream. A trace in camera coordinates does not establish depth or world alignment.",
+    "https://www.shottracerapp.com/streaming"
+  ],
+  [
+    "Trackman. Trackman 4 Launch Monitor.",
+    "Equipment overview describing radar and camera sensing. A paired monitor is a candidate source of launch estimates. Its outputs would require independent checks.",
+    "https://www.trackman.com/golf/launch-monitors/trackman-4"
+  ],
+  [
+    "S. Kiener. Carryzone – Golf Ball Tracer.",
+    "Apple App Store, US listing. The app draws a shot trace and guides the user towards a mapped landing zone. This provides a close comparison for the recovery workflow.",
+    "https://apps.apple.com/us/app/carryzone-golf-ball-tracer/id6835112582"
+  ],
+  [
+    "D. Forsgren and S. Norheim. Motion based pre-processing of two-dimensional image data prior to three-dimensional object tracking with virtual time synchronization.",
+    "WO2022034245A1, published 17 February 2022. Relevant to time alignment when combining multiple camera views.",
+    "https://patents.google.com/patent/WO2022034245A1/en"
+  ],
+  [
+    "AMA Golf Zon. AMA Caddy Pro Golf Glasses.",
+    "Seller listing, Live Shot Tracer section. Describes an impact-triggered visual trace. No independent latency or accuracy data were obtained for this review.",
+    "https://amagolfzon.com/products/caddy-vision-pro?variant=72120303550602"
+  ],
+  [
+    "N. A. Leech. Golf aid including heads up display.",
+    "US20170095720A9, published 6 April 2017. Describes a golf display and ball-flight visualisation. Relevant to the proposed wearable overlay.",
+    "https://patents.google.com/patent/US20170095720A9/en"
+  ],
+  [
+    "CaddieVision. Lost Ball mode.",
+    "Manufacturer roadmap, future modes. Describes manually locking a ball in view. The announcement is evidence of a concept and gives no field recovery rate.",
+    "https://caddievision.com/"
+  ],
+  [
+    "ForeAI. Golf Ball Finder.",
+    "Google Play listing. The developer reports detections of similar-looking objects. This motivates a separate identity check before accepting the endpoint.",
+    "https://play.google.com/store/apps/details?id=com.epixest.foreai"
+  ],
+  [
+    "The R&A. Committee Procedures, Section 8, Model Local Rule G-5.",
+    "Prohibition of electronic distance measurement when adopted by the Committee. Check the conditions for the event before enabling distance information.",
+    "https://www.randa.org/rog/committee-procedures/8"
+  ],
+  [
+    "S. Wang, Y. Xu, Y. Zheng, M. Zhu, H. Yao and Z. Xiao (2019). Tracking a Golf Ball With High-Speed Stereo Vision System.",
+    "IEEE Transactions on Instrumentation and Measurement 68(8), 2742–2754. DOI 10.1109/TIM.2018.2869180. Indoor stereo tracking under controlled lighting.",
+    "https://doi.org/10.1109/TIM.2018.2869180"
+  ],
+  [
+    "T. Naruo, T. Mizota and H. Shimozono (2004). Aerodynamic Force Measurement of Highly Spinning Golf Ball in Uniform Flow and Trajectory Experiment.",
+    "Transactions of the Japan Society of Mechanical Engineers, Series B 70(697), 2371–2377. DOI 10.1299/kikaib.70.2371. Wind-tunnel forces and flight comparison.",
+    "https://doi.org/10.1299/kikaib.70.2371"
+  ]
+]
